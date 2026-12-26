@@ -17,7 +17,7 @@ public class JarPackagingIntegrityTest {
     @Test
     @DisplayName("Mod JAR contains mod.info, root preview, and all assets under resources/ directory")
     void testJarPackageStructure() throws IOException {
-        File jarFile = new File("build/jar/LettherebeLight!-1.3.3-1.0.0.jar");
+        File jarFile = new File("build/jar/LettherebeLight!-1.4.1-1.0.1.jar");
         if (!jarFile.exists()) {
             return; // Skip if jar hasn't been built yet during initial compile
         }

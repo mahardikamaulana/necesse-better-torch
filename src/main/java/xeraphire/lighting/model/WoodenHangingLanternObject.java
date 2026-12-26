@@ -1,6 +1,5 @@
 package xeraphire.lighting.model;
 
-import necesse.engine.gameLoop.tickManager.Performance;
 import necesse.engine.gameLoop.tickManager.TickManager;
 import necesse.entity.mobs.PlayerMob;
 import necesse.gfx.camera.GameCamera;
@@ -51,7 +50,7 @@ public class WoodenHangingLanternObject extends OutdoorLampObject {
 
             @Override
             public void draw(TickManager tickManager) {
-                Performance.record(tickManager, "woodenLanternDraw", () -> options.draw());
+                options.draw();
             }
         });
     }

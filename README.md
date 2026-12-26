@@ -1,6 +1,6 @@
 # Let there be Light!
 
-**Let there be Light!** is a gameplay and lighting overhaul mod for **Necesse 1.3.3** designed to make cave exploration safer, base building more stylish, and automated lighting effortless.
+**Let there be Light!** is a gameplay and lighting overhaul mod for **Necesse 1.4.1** designed to make cave exploration safer, base building more stylish, and automated lighting effortless.
 
 ---
 
@@ -102,7 +102,7 @@ Settings can be customized in:
 
 ## Installation
 
-1. Download `LettherebeLight!-1.3.3-1.0.0.jar` from the [Releases](https://github.com/mahardikamaulana/necesse-better-torch/releases) page.
+1. Download `LettherebeLight!-1.4.1-1.0.1.jar` from the [Releases](https://github.com/mahardikamaulana/necesse-better-torch/releases) page.
 2. Place the JAR file into your `Necesse/mods/` folder.
 3. Launch Necesse and make sure the mod is enabled in the Mods menu.
 
@@ -121,5 +121,5 @@ This mod builds upon, integrates, and draws inspiration from incredible work by 
 ## Mod Details
 - **Mod Name**: Let there be Light!
 - **Mod ID**: `xeraphire.lighting`
-- **Target Game Version**: `1.3.3`
+- **Target Game Version**: `1.4.1` (stable and new renderer beta)
 - **Repository**: [https://github.com/mahardikamaulana/necesse-better-torch](https://github.com/mahardikamaulana/necesse-better-torch)

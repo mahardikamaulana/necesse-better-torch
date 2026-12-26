@@ -171,7 +171,7 @@ if [ -n "$CLI_CHANGE_NOTE" ]; then
     CHANGE_NOTE="$CLI_CHANGE_NOTE"
 else
     read -rp "Enter Change Note (optional, press Enter to use default): " USER_CHANGE_NOTE
-    CHANGE_NOTE="${USER_CHANGE_NOTE:-Release v1.0.0 for Necesse 1.3.3}"
+    CHANGE_NOTE="${USER_CHANGE_NOTE:-v1.0.1 for Necesse 1.4.1. Fixed a crash on the new renderer beta when a lamp or lantern was on screen, and light that stayed wrong after building or digging far from a lamp.}"
 fi
 
 # 5. Update workshop_item.vdf

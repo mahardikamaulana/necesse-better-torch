@@ -1,6 +1,5 @@
 package xeraphire.lighting.model;
 
-import necesse.engine.gameLoop.tickManager.Performance;
 import necesse.engine.gameLoop.tickManager.TickManager;
 import necesse.engine.util.GameRandom;
 import necesse.entity.mobs.PlayerMob;
@@ -48,7 +47,7 @@ public class SteelLampPostObject extends OutdoorLampObject {
 
             @Override
             public void draw(TickManager tickManager) {
-                Performance.record(tickManager, "steelLampDraw", () -> options.draw());
+                options.draw();
             }
         });
     }

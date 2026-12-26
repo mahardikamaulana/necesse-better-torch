@@ -87,8 +87,8 @@ Huge thanks and appreciation to the original mod creators whose foundational wor
 Free, open-source, and actively maintained.
 [list]
 [*] [b]GitHub Repository[/b]: [url=https://github.com/mahardikamaulana/necesse-better-torch]https://github.com/mahardikamaulana/necesse-better-torch[/url]
-[*] Tested and verified on Necesse 1.3.3.
+[*] Works on Necesse 1.4.1, both the normal version and the new renderer beta.
 [/list]
 [i]If this mod saved your eyes or your sanity, leave a thumbs up and a favorite on the Workshop![/i]"
-	"changenote"		"Release v1.0.0 for Necesse 1.3.3"
+	"changenote"		"v1.0.1 for Necesse 1.4.1. Fixed a crash on the new renderer beta when a lamp or lantern was on screen, and light that stayed wrong after building or digging far from a lamp."
 }

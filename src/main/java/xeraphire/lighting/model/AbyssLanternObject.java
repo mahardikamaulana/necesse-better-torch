@@ -1,6 +1,5 @@
 package xeraphire.lighting.model;
 
-import necesse.engine.gameLoop.tickManager.Performance;
 import necesse.engine.gameLoop.tickManager.TickManager;
 import necesse.engine.localization.Localization;
 import necesse.engine.util.GameMath;
@@ -71,7 +70,7 @@ public class AbyssLanternObject extends OutdoorLampObject {
 
             @Override
             public void draw(TickManager tickManager) {
-                Performance.record(tickManager, "abyssLanternDraw", () -> options.draw());
+                options.draw();
             }
         });
     }
