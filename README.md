@@ -102,7 +102,7 @@ Settings can be customized in:
 
 ## Installation
 
-1. Download `LettherebeLight!-1.4.1-1.0.1.jar` from the [Releases](https://github.com/mahardikamaulana/necesse-better-torch/releases) page.
+1. Download `LettherebeLight!-1.4.1-1.0.2.jar` from the [Releases](https://github.com/mahardikamaulana/necesse-better-torch/releases) page.
 2. Place the JAR file into your `Necesse/mods/` folder.
 3. Launch Necesse and make sure the mod is enabled in the Mods menu.
 

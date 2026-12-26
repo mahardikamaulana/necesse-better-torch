@@ -2,11 +2,13 @@
 {
 	"appid"		"1169040"
 	"publishedfileid"		"3792358584"
-	"contentfolder"		"/Users/dika/Project/Games/necesse-better-torch/build/workshop"
-	"previewfile"		"/Users/dika/Project/Games/necesse-better-torch/src/main/resources/preview.png"
+	"contentfolder"		"/Users/dika/Project/Games/Necesse/necesse-better-torch/build/workshop"
+	"previewfile"		"/Users/dika/Project/Games/Necesse/necesse-better-torch/src/main/resources/preview.png"
 	"visibility"		"0"
 	"title"		"Let there be Light!"
-	"description"		"[h1]And the Player said: 'Let there be Light!'[/h1]
+	"description"		"[h1]WORKS ON NECESSE v1.4.1[/h1]
+
+[h1]And the Player said: 'Let there be Light!'[/h1]
 [h2]The Book of Necessians 1:1-5[/h2]
 [i]1. In the beginning the world was without form, and void; and darkness was upon the face of the deep caverns.
 2. And the spirit of the Player moved upon the dark terrain, bearing a wooden stick dipped in pitiful resin.
@@ -69,7 +71,7 @@ If you have the [b]AutoTorch[/b] mod installed, this mod seamlessly upgrades its
 [h2]Configuration & Customization[/h2]
 Everything is customizable in [b]settings/lighting/settings.cfg[/b]:
 [list]
-[*] Adjust brightness of any fixture (supports up to 5000 light with automatic safety guardrails).
+[*] Adjust brightness of any fixture
 [*] Customize color warmth, hue, and saturation.
 [*] Choose recipe difficulty (EASY, MEDIUM, HARD).
 [*] Full multiplayer synchronization: Server settings automatically push to connecting clients.
@@ -86,9 +88,8 @@ Huge thanks and appreciation to the original mod creators whose foundational wor
 [h2]Source Code & Community[/h2]
 Free, open-source, and actively maintained.
 [list]
-[*] [b]GitHub Repository[/b]: [url=https://github.com/mahardikamaulana/necesse-better-torch]https://github.com/mahardikamaulana/necesse-better-torch[/url]
-[*] Works on Necesse 1.4.1, both the normal version and the new renderer beta.
+[*] [url=https://github.com/mahardikamaulana/necesse-better-torch][b]GitHub Repository[/b][/url]
 [/list]
 [i]If this mod saved your eyes or your sanity, leave a thumbs up and a favorite on the Workshop![/i]"
-	"changenote"		"v1.0.1 for Necesse 1.4.1. Fixed a crash on the new renderer beta when a lamp or lantern was on screen, and light that stayed wrong after building or digging far from a lamp."
+	"changenote"		"v1.0.2 for Necesse 1.4.1. Light updates are much faster: Better Torches now cost less than the game's own torches, and the game's torches got faster too. Fixed wrong light where lamps of different brightness overlap, and light that stayed behind after a lamp was destroyed. In multiplayer, the server and all players need this version."
 }

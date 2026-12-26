@@ -171,7 +171,7 @@ if [ -n "$CLI_CHANGE_NOTE" ]; then
     CHANGE_NOTE="$CLI_CHANGE_NOTE"
 else
     read -rp "Enter Change Note (optional, press Enter to use default): " USER_CHANGE_NOTE
-    CHANGE_NOTE="${USER_CHANGE_NOTE:-v1.0.1 for Necesse 1.4.1. Fixed a crash on the new renderer beta when a lamp or lantern was on screen, and light that stayed wrong after building or digging far from a lamp.}"
+    CHANGE_NOTE="${USER_CHANGE_NOTE:-v1.0.2 for Necesse 1.4.1. Light updates are much faster: Better Torches now cost less than the game's own torches, and the game's torches got faster too. Fixed wrong light where lamps of different brightness overlap, and light that stayed behind after a lamp was destroyed. In multiplayer, the server and all players need this version.}"
 fi
 
 # 5. Update workshop_item.vdf
